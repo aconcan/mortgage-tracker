@@ -1,1 +1,1 @@
-rootProject.name = "mortgage-tracker"
+rootProject.name = "mortgage-trackers"
